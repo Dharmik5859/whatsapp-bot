@@ -1,0 +1,10 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+python-multipart==0.0.6
+python-dotenv==1.0.0
+requests==2.31.0
+twilio==8.10.0
+zeep==4.3.2
+transformers==4.46.0
+torch==2.5.1
+accelerate==1.2.1
